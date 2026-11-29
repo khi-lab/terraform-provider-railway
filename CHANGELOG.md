@@ -1,3 +1,7 @@
+## 0.6.2-khi.1 (khi-lab fork)
+
+* Do not send unmanaged service instance settings on update. `serviceInstanceUpdate` always carried `cronSchedule: null`, `dockerfilePath: ""`, `drainingSeconds: 0`, `ipv6EgressEnabled: false` and `overlapSeconds: 0`, which Railway now rejects with "Problem processing request". They are only sent when set. As a consequence, removing `cron_schedule` from a configuration no longer clears it on Railway.
+
 ## 0.6.2
 
 ### Enhancements
